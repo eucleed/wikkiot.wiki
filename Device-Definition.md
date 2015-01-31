@@ -35,3 +35,21 @@ DeviceDefinition lamp = DefinitionBuilder.create("Lamp", "eucleed.iot", "1.0")
 			.build();
 ```
 
+##### Device definition of a switch
+
+```
+DeviceDefinition remote = DefinitionBuilder.create("Remote", "eucleed.iot", "1.0")
+				.addEvent("OnSwitchOn", "When switch on is pressed on remote")
+				.addEvent("OnSwitchOff", "When Switch off is pressed on remote")
+			.build();
+````
+
+
+### Publish a definition to a device definition registry server
+
+```
+DefinitionRegistryClient client = new DefinitionRegistryClient(ENDPOINT);
+```
+
+
+
