@@ -1,8 +1,9 @@
 # Device definition.
 
-The device definition is part of the wikkiot protocol.
+The device definition is part of the [Wikkiot protocol](Wikkiot-protocol)
 
 The device definition defines a contract between the object builder and the interaction builder.
+
 The device definition states the following info:
 * The events it can emit
 * The functions that it can execute
