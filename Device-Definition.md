@@ -7,7 +7,7 @@ The device definition states the following info:
 * The events it can emit
 * The functions that it can execute
 
-
+<script src="https://gist.github.com/eucleed/7644c044536cffce7f9a.js"></script>
 
 e.g The device definition of a simple switch would be
 
