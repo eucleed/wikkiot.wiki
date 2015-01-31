@@ -13,7 +13,9 @@ When building inter object communication systems , there are 2 types of implemen
 The framework has been designed in such a way in order to allow the object builder have complete abstraction on the interaction builder and vice versa.
 To achieve this, we use a [device definition](Device-Definition).
 
+#####The device definition
 
+The device definition defines a contract between the object builder and the interaction builder.
 
 
 #####The device definition emulator.
@@ -23,6 +25,36 @@ The emulator does the following:
 * Logs functions being invoked
 * Provides buttons to emit events specified in the device definition.
 
+####The device
+The figure below shows the level of abstractions between the wikkiot server down to the end user appliance.
+
+![](http://72.13.93.222/device%20abstraction.png)
+
+#####The wikkiot protocol 
+It is a technology agnostic protocol. It communicates with the wikkiot server using standard websocket.
+
+#####The device driver
+
+The device driver is a software installed on the microcontroller. 
+
+It is the bridge between the physical microcontroller and the wikkiot server. 
+
+We currently provide driver framework for:
+
+* microcontrollers that is embedded with a jvm
+* Arduino
+* Raspberry
+
+Help is required to provide support for other microcontrollers. 
+
+Support for picaxe microcontroller would be very helpful.
+
+#####The microcontroller.
+It can be any microcontroller that can send and receive  json data via websocket.
+
+
+#####The end user appliance
+The microcontroller sends electric impulse to the end user appliance circuit.
 
 
 ### Get started
