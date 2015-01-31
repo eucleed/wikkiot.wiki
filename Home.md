@@ -45,7 +45,7 @@ Check if server is running http://localhost:8080/wikkiot
 <dependency>
   <groupId>org.castafiore</groupId>
   <artifactId>iot.driver.java</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>x.x.x</version>
 </dependency>
 
 ```
