@@ -30,7 +30,7 @@ The following fields are required
 3.  versionId
 ```
 
-A device builder can build a device definition and publish it on a device definition registry server
+A device builder can build a device definition and publish it on a [device definition registry](../Device-definition-registry-server)
 
 
 ##### Device definition for a simple lamp
