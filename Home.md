@@ -1,29 +1,15 @@
 ### Welcome to wikkiot IOT framework
 
-The wikkiot API is a service that allows devices equipped with a microcontroller and wifi to interact between each other. A device communicates with another device via a wikkiot server using the wikkiot protocol. The protocol has been defined generic enough to allow any type of interaction.
+The wikkiot framework is a service that allows devices equipped with a microcontroller and wifi to interact between each other. A device communicates with another device via a wikkiot server using the wikkiot protocol. The protocol has been defined generic enough to allow any type of interaction.
 
 ![wikiot schema](http://72.13.93.222/intro.png)
 
-The framework addresses the following issue:
 
-When building inter object communication systems , there are 2 types of implementations.
-* Building the objects i.e. devices.
-* Implement the interactions between the objects.
+####The wikkiot server
+The wikkiot server listens to events from devices. It executes a business logic.
+It also invokes functions on devices.
 
-The framework has been designed in such a way in order to allow the object builder have complete abstraction on the interaction builder and vice versa.
-To achieve this, we use a [device definition](Device-Definition).
-
-#####The device definition
-
-The device definition defines a contract between the object builder and the interaction builder.
-
-
-#####The device definition emulator.
-As wikkiot programmer will probably not already have the physical device before hand. We provide an online device definition emulator.  This is a convenient tool to build interactions and test them until the physical device is ready.
-
-The emulator does the following:
-* Logs functions being invoked
-* Provides buttons to emit events specified in the device definition.
+In the diagram above, the wikkiot server receives event "OnBrighLight" from the light sensor. It then invokes "StartMachine" from device coffee machine and so on.
 
 ####The device
 The figure below shows the level of abstractions between the wikkiot server down to the end user appliance.
@@ -55,6 +41,30 @@ It can be any microcontroller that can send and receive  json data via websocket
 
 #####The end user appliance
 The microcontroller sends electric impulse to the end user appliance circuit.
+
+
+
+#####The device definition
+
+The framework addresses the following issue:
+
+When building inter object communication systems , there are 2 types of implementations.
+* Building the objects i.e. devices.
+* Implement the interactions between the objects.
+
+The framework has been designed in such a way in order to allow the object builder have complete abstraction on the interaction builder and vice versa.
+
+To achieve this, we use a [device definition](Device-Definition).
+
+The device definition defines a contract between the object builder and the interaction builder.
+
+
+#####The device definition emulator.
+As wikkiot programmer will probably not already have the physical device before hand. We provide an online device definition emulator.  This is a convenient tool to build interactions and test them until the physical device is ready.
+
+The emulator does the following:
+* Logs functions being invoked
+* Provides buttons to emit events specified in the device definition.
 
 
 ### Get started
