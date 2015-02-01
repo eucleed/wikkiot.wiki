@@ -19,6 +19,13 @@ The figure below shows the level of abstractions between the wikkiot server down
 #####The wikkiot protocol 
 It is a technology agnostic protocol. It communicates with the wikkiot server using standard websocket.
 
+The wikkiot protocol uses websocket to transmit json messages.
+
+The figure below shows the steps followed to initialize a device with the wikkiot server.
+
+![](http://72.13.93.222/protocol.png)
+
+
 #####The device driver
 
 The device driver is a software installed on the microcontroller. 
