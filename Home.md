@@ -9,7 +9,7 @@ The wikkiot framework is a service that allows devices equipped with a microcont
 The wikkiot server listens to events from devices. It executes a business logic.
 It also invokes functions on devices.
 
-In the diagram above, the wikkiot server receives event "OnBrighLight" from the light sensor. It then invokes "StartMachine" from device coffee machine and so on.
+In the diagram above, the wikkiot server receives event "OnHighLuminosity" from the light sensor. It then invokes "StartMachine" from device coffee machine and so on.
 
 ####The device
 The figure below shows the level of abstractions between the wikkiot server down to the end user appliance.
@@ -28,26 +28,26 @@ The figure below shows the steps followed to initialize a device with the wikkio
 
 #####The device driver
 
-The device driver is a software installed on the microcontroller. 
+The device driver is a software installed on the micro-controller. 
 
-It is the bridge between the physical microcontroller and the wikkiot server. 
+It is the bridge between the physical micro-controller and the wikkiot server. 
 
 We currently provide driver framework for:
 
-* microcontrollers that is embedded with a jvm
+* micro-controllers that is embedded with a jvm
 * Arduino
 * Raspberry
 
-Help is required to provide support for other microcontrollers. 
+Help is required to provide support for other micro-controllers. 
 
-Support for picaxe microcontroller would be very helpful.
+Support for picaxe micro-controller would be very helpful.
 
-#####The microcontroller.
-It can be any microcontroller that can send and receive  json data via websocket.
+#####The micro-controller.
+It can be any micro-controller that can send and receive  json data via websocket.
 
 
 #####The end user appliance
-The microcontroller sends electric impulse to the end user appliance circuit.
+The micro-controller sends electric impulse to the end user appliance circuit. It is up to the electronic engineer to make the device react according to the signal output by the micro-controller.
 
 
 
